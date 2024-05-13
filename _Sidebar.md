@@ -1,9 +1,8 @@
 # MENU
 
-* [home page](#home page)
+* [homepage](#homepage)
 
 *  [ping](#ping) 
-
 
 *  [netstat](#netstat)
 
