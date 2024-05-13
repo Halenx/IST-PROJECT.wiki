@@ -1,5 +1,7 @@
 # MENU
 
+* [home page](#home page)
+
 *  [ping](#ping) 
 
 
