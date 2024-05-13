@@ -6,18 +6,18 @@
 
 *  [Netstat](#netstat)
 
-* [nmap](#nmap)
+* [Nmap](#nmap)
 
-* [traceroute](#traceroute)
+* [Traceroute](#traceroute)
 
-* [iptables](#iptables)                             
+* [Iptables](#iptables)                             
 
-* [grep](#grep)
+* [Grep](#grep)
 
-* [ssh](#ssh)            
+* [Ssh](#ssh)            
 
-* [chmod](#chmod)
+* [Chmod](#chmod)
 
-* [openssl](#openssl)
+* [Openssl](#openssl)
 
-* [sudo](#sudo)
+* [Sudo](#sudo)
