@@ -2,7 +2,7 @@
 
 *  [Home](#Home) 
 
-*  [Ping](#Ping) 
+   [Ping](ping.md)
 
 *  [Netstat](#Netstat)
 
