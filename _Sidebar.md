@@ -1,12 +1,12 @@
 # MENU
 
-*  [Home](#Home) 
+*  [Home](Home) 
 
-   [Ping](ping)
+*  [Ping](Ping)
 
-*  [Netstat](#Netstat)
+*  [Netstat](Netstat)
 
-* [Nmap](#nmap)
+* [Nmap](Nmap)
 
 * [Traceroute](#traceroute)
 
