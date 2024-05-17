@@ -1,23 +1,23 @@
 # MENU
 
-- [Ping](ping.md)
+- [Ping](ping)
 
-- [Netstat](netstat.md)
+- [Netstat](netstat)
 
-- [Nmap](nmap.md)
+- [Nmap](nmap)
 
-- [Traceroute](traceroute.md)
+- [Traceroute](traceroute)
 
-- [Iptables](iptables.md)
+- [Iptables](iptables)
 
-- [Grep](grep.md)
+- [Grep](grep)
 
-- [Ssh](ssh.md)
+- [Ssh](ssh)
 
-- [Chmod](chmod.md)
+- [Chmod](chmod)
 
-- [Openssl](openssl.md)
+- [Openssl](openssl)
 
-- [Sudo](sudo.md)    
+- [Sudo](sudo)    
 
 
