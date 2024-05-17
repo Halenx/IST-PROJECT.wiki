@@ -1,5 +1,7 @@
 # MENU
 
+- [Home](home)
+
 - [Ping](ping)
 
 - [Netstat](netstat)
