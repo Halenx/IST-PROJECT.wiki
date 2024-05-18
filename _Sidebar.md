@@ -1,22 +1,20 @@
 # MENU
 
-- [Home](home)
+- [Ping](ping) :grinning:
 
-- [Ping](ping)
+- [Netstat](netstat) :grinning:
 
-- [Netstat](netstat)
+- [Nmap](nmap) :mask:
 
-- [Nmap](nmap)
+- [Traceroute](traceroute)  :sunglasses:
 
-- [Traceroute](traceroute)
+- [Chiper](chiper):mask:
 
-- [Chiper](chiper)
+- [Iptables](iptables) :sunglasses:
 
-- [Iptables](iptables)
+- [Grep](grep) :sunglasses:
 
-- [Grep](grep)
+- [Ssh](ssh) :mask:
 
-- [Ssh](ssh)
-
-- [Openssl](openssl)
+- [Openssl](openssl) :pleading_face:
 
