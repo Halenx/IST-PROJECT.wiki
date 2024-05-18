@@ -1,5 +1,7 @@
 # MENU
 
+- [Secedit](secedit) :see_no_evil:
+
 - [Ping](ping) :grinning:
 
 - [Netstat](netstat) :grinning:
@@ -15,6 +17,8 @@
 - [Grep](grep) :sunglasses:
 
 - [Ssh](ssh) :mask:
+
+
 
 - [Openssl](openssl) :pleading_face:
 
