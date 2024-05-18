@@ -20,6 +20,3 @@
 
 - [Openssl](openssl)
 
-- [Sudo](sudo)    
-
-
