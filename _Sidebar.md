@@ -1,24 +1,24 @@
 # MENU
 
+- [Home](home) 🏠 
+
 - [Secedit](secedit) :see_no_evil:
 
-- [Ping](ping) :grinning:
+- [Ping](ping) :panda_face:
 
-- [Netstat](netstat) :grinning:
+- [Netstat](netstat) :panda_face:
 
-- [Nmap](nmap) :mask:
+- [Nmap](nmap) :panda_face:
 
 - [Traceroute](traceroute)  :sunglasses:
 
-- [Chiper](chiper):mask:
+- [Chiper](chiper):panda_face:
 
-- [Iptables](iptables) :sunglasses:
+- [Iptables](iptables) :panda_face:
 
-- [Grep](grep) :sunglasses:
+- [Grep](grep) :panda_face:
 
-- [Ssh](ssh) :mask:
+- [Ssh](ssh) :panda_face:
 
-
-
-- [Openssl](openssl) :pleading_face:
+- [Openssl](openssl) :panda_face:
 
